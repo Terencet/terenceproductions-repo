@@ -105,7 +105,7 @@ main {
     flex-direction: column;
     gap: 12px;
 }
-
+/*
 h1 {
     margin: 0;
     font-size: clamp(26px, 6.2vw, 46px);
@@ -123,8 +123,40 @@ h1 {
     display: block;
     margin-top: 6px;
 }
+*/
 
-/* “Teaser preview” card (still uses the background video behind it) */
+h1{
+  margin: 0;
+  font-size: clamp(38px, 5vw, 62px);
+  line-height: 1.05;
+  letter-spacing: -0.03em;
+  font-weight: 800;
+
+  /* crisp highlight */
+  text-shadow:
+    0 1px 0 rgba(255,255,255,.08),
+    0 12px 40px rgba(0,0,0,.55);
+}
+
+.lead{
+  display: block;
+  margin: 10px 0 0;
+  font-size: clamp(16px, 2vw, 20px);
+  line-height: 1.6;
+  max-width: 62ch;
+
+  /* colorful but readable */
+  background: linear-gradient(90deg, rgba(110,168,255,1), rgba(120,240,200,1));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+
+  /* soft separation from background */
+  filter: drop-shadow(0 10px 24px rgba(0,0,0,.35));
+}
+
+
+/* Teaser preview card (still uses the background video behind it) */
 .teaserMeta {
     display: flex;
     align-items: center;
