@@ -144,7 +144,8 @@ h1::after{
   width: 56%;
   height: 4px;
   border-radius: 999px;
-  background: linear-gradient(90deg, rgba(110,168,255,1), rgba(120,240,200,1));
+  /*background: linear-gradient(90deg, rgba(110,168,255,1), rgba(120,240,200,1));*/
+  background: linear-gradient(90deg, rgb(196, 110, 255), rgb(120, 240, 200));
   opacity: .95;
 }
 
@@ -155,7 +156,8 @@ h1::after{
   max-width: 64ch;
   /*color: rgba(233,238,252,.78);*/
 
-  background: linear-gradient(90deg, rgba(110,168,255,1), rgba(120,240,200,1));
+  /*background: linear-gradient(90deg, rgba(110,168,255,1), rgba(120,240,200,1));*/
+  background: linear-gradient(90deg, rgb(255, 110, 110), rgb(120, 240, 200));
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
