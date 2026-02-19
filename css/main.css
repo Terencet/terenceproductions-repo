@@ -127,32 +127,44 @@ h1 {
 
 h1{
   margin: 0;
-  font-size: clamp(38px, 5vw, 62px);
-  line-height: 1.05;
-  letter-spacing: -0.03em;
-  font-weight: 800;
+  font-size: clamp(36px, 4.6vw, 56px);
+  line-height: 1.08;
+  letter-spacing: -0.02em;
+  font-weight: 850;
+  position: relative;
+  display: inline-block;
+  padding-bottom: 10px;
+}
 
-  /* crisp highlight */
-  text-shadow:
-    0 1px 0 rgba(255,255,255,.08),
-    0 12px 40px rgba(0,0,0,.55);
+h1::after{
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 56%;
+  height: 4px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, rgba(110,168,255,1), rgba(120,240,200,1));
+  opacity: .95;
 }
 
 .lead{
-  display: block;
-  margin: 10px 0 0;
-  font-size: clamp(16px, 2vw, 20px);
-  line-height: 1.6;
-  max-width: 62ch;
+  margin: 12px 0 0;
+  font-size: clamp(16px, 1.8vw, 19px);
+  line-height: 1.65;
+  max-width: 64ch;
+  /*color: rgba(233,238,252,.78);*/
 
-  /* colorful but readable */
   background: linear-gradient(90deg, rgba(110,168,255,1), rgba(120,240,200,1));
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
+}
 
-  /* soft separation from background */
-  filter: drop-shadow(0 10px 24px rgba(0,0,0,.35));
+
+.lead strong{
+  color: rgba(120,240,200,.95);
+  font-weight: 800;
 }
 
 
